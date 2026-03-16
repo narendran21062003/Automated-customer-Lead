@@ -1,0 +1,9 @@
+selenium
+webdriver-manager
+beautifulsoup4
+requests
+google-generativeai
+streamlit
+plotly
+pandas
+openpyxl
